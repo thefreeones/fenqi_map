@@ -1,0 +1,15 @@
+{
+  "name": "divergence-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "分歧地图（知乎黑客松 S3）服务端与静态前端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/judgement.test.js && node test/extract-resilience.test.js && node test/search-semantics.test.js && node test/session-ticket.test.js && node test/http-guard.test.js && node test/sample-scope.test.js && node test/stance-structure.test.js && node test/snapshot-auth.test.js && node test/build-queries.test.js && node test/ui-behavior.test.js && node test/fact-match.test.js && node test/fact-gate-fixture.test.js && node test/corpus-consistency.test.js && node test/product-retake.test.js && node test/onboarding.test.js && node test/static-headers.test.js && node test/fonts-static.test.js && node test/preset-lock-topic.test.js && node test/claim-stance-consistency.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}

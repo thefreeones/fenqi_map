@@ -1,0 +1,16 @@
+[Unit]
+Description=Divergence Map (分歧地图)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/zhihu_hacker
+ExecStart=/opt/zhihu_hacker/deploy/start.sh
+Restart=on-failure
+RestartSec=3
+# 启动脚本会读取 /opt/zhihu_hacker/.env，不要在这里写密钥
+Environment=MOCK=0
+Environment=PORT=8080
+
+[Install]
+WantedBy=multi-user.target
