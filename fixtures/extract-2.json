@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "claims": [
+    {
+      "id": "c10",
+      "item_id": "1011",
+      "text": "最高法与人社部典型案例已明确认定 996 严重违法",
+      "layer": "L3",
+      "layer_conf": 0.95,
+      "layer_reason": "引述现行司法机关规范性定性，属规则层",
+      "tier": "primary",
+      "quote": "明确指出「996」工作制严重违反法律关于延长工作时间上限的规定，相关公司规章制度应认定为无效。",
+      "cross_layer": false,
+      "l3_kind": "statute"
+    },
+    {
+      "id": "c11",
+      "item_id": "1012",
+      "text": "就算允许调休或补偿，拿健康换短期现金流也不该被鼓励",
+      "layer": "L5",
+      "layer_conf": 0.79,
+      "layer_reason": "否定规则层面补偿，坚持健康优先（兼 L3）",
+      "tier": "experience",
+      "quote": "拿健康换短期现金流本身就是一条不该被鼓励的规则。",
+      "cross_layer": true,
+      "l3_kind": null
+    },
+    {
+      "id": "c12",
+      "item_id": "1013",
+      "text": "在年轻阶段用高强度加班攒首付是一种合理的个人选择",
+      "layer": "L5",
+      "layer_conf": 0.84,
+      "layer_reason": "关乎个人人生节奏与权衡选择，属价值层",
+      "tier": "experience",
+      "quote": "每个人有权利选择自己的生活节奏。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c13",
+      "item_id": "1014",
+      "text": "强行限制研发工时早晚会导致高薪岗位向海外转移",
+      "layer": "L2",
+      "layer_conf": 0.87,
+      "layer_reason": "使用「早晚会」断言未来后果，属于预测层",
+      "tier": "assertion",
+      "quote": "跨国公司和大厂早晚会把一部分高成本研发中心转移到东南亚或者东欧",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c14",
+      "item_id": "1015",
+      "text": "很多企业超时加班但员工单位小时报酬未随工时同步上涨",
+      "layer": "L1",
+      "layer_conf": 0.88,
+      "layer_reason": "陈述统计数据中工资与工时的已发生状态，属事实层",
+      "tier": "primary",
+      "quote": "员工单位小时报酬并未随工时同步上涨。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c15",
+      "item_id": "1016",
+      "text": "争论双方把「强制免费加班」和「明码标价多劳多得」混为一谈",
+      "layer": "L4",
+      "layer_conf": 0.89,
+      "layer_reason": "界定清晰「加班」的两种口径后部分分歧可消解，属定义层",
+      "tier": "assertion",
+      "quote": "把这两个概念切开，至少一半的口水仗会立刻消失。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c16",
+      "item_id": "1017",
+      "text": "全国企业就业人员周均工时长期超过四十小时标准基准",
+      "layer": "L1",
+      "layer_conf": 0.93,
+      "layer_reason": "指向国家统计局已公布的统计数据，属事实层",
+      "tier": "primary",
+      "quote": "近年来周均工时长期维持在四十八小时以上，明显高于每周四十小时的标准工时基准。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c17",
+      "item_id": "1018",
+      "text": "下游小厂靠加班赶急单才不至于丢单发不出工资",
+      "layer": "L6",
+      "layer_conf": 0.86,
+      "layer_reason": "立足中小外包企业主的生存与收益位置表达，属利益层",
+      "tier": "experience",
+      "quote": "很多时候不是老板想折磨人，是产业链下游根本没留缓冲余地。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c18",
+      "item_id": "1019",
+      "text": "现行条例下超时加班行政罚款极低，难以约束企业",
+      "layer": "L3",
+      "layer_conf": 0.91,
+      "layer_reason": "说明现行劳动保障监察条例处罚标准及法律规定，属规则层",
+      "tier": "primary",
+      "quote": "往往只是责令改正加按每人一百至五百元标准罚款",
+      "cross_layer": false,
+      "l3_kind": "statute"
+    }
+  ],
+  "warnings": [
+    "1 条内容未能抽出有效主张"
+  ]
+}

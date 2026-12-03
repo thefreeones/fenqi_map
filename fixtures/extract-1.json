@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "claims": [
+    {
+      "id": "c1",
+      "item_id": "1001",
+      "text": "法定工时上限是硬约束，996 已远超每月 36 小时上限",
+      "layer": "L3",
+      "layer_conf": 0.94,
+      "layer_reason": "问的是「按条文怎么规定」，属规则层，可核",
+      "tier": "primary",
+      "quote": "延长工作时间一般每日不得超过一小时，特殊原因每日不得超过三小时，每月不得超过三十六小时。",
+      "cross_layer": false,
+      "l3_kind": "statute"
+    },
+    {
+      "id": "c2",
+      "item_id": "1002",
+      "text": "「自愿加班」不能用来豁免法律义务",
+      "layer": "L3",
+      "layer_conf": 0.9,
+      "layer_reason": "劳动者同意不改变强制性规定的效力，属规则层",
+      "tier": "primary",
+      "quote": "劳动者签字同意不改变强制性规定的效力。",
+      "cross_layer": false,
+      "l3_kind": "statute"
+    },
+    {
+      "id": "c3",
+      "item_id": "1003",
+      "text": "高强度加班换来的收入，对某些阶段的人是划算选择",
+      "layer": "L5",
+      "layer_conf": 0.85,
+      "layer_reason": "问的是「值不值得」，没有可查对象，只能由本人赋权",
+      "tier": "experience",
+      "quote": "对我那个阶段来说，用高强度时间换启动资金这买卖划算。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c4",
+      "item_id": "1004",
+      "text": "禁止加班会让一部分人失去高薪或收入来源",
+      "layer": "L2",
+      "layer_conf": 0.86,
+      "layer_reason": "指向未来后果，属于预测，不可证实也不可证伪",
+      "tier": "assertion",
+      "quote": "最后一部分基层从业者反而会失去拿高薪的机会。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c5",
+      "item_id": "1005",
+      "text": "工时问题的根源是劳动力供需与议价结构",
+      "layer": "L6",
+      "layer_conf": 0.84,
+      "layer_reason": "立场与说话者的收益、代价位置相关，标利益位置",
+      "tier": "assertion",
+      "quote": "工时问题的根源是劳动力供需与议价结构。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c6",
+      "item_id": "1006",
+      "text": "用「违法」来论证「不该干」，是把两件事焊在一起",
+      "layer": "L3",
+      "layer_conf": 0.81,
+      "layer_reason": "区分法律评价与个人正当性（兼 L5）",
+      "tier": "assertion",
+      "quote": "法律评价与个人选择的正当性是两个问题",
+      "cross_layer": true,
+      "l3_kind": "case"
+    },
+    {
+      "id": "c7",
+      "item_id": "1007",
+      "text": "每周超长工时会显著推高卒中与心脏病死亡风险",
+      "layer": "L1",
+      "layer_conf": 0.93,
+      "layer_reason": "指向已发布的流调统计事实，可通过原始研究核验",
+      "tier": "primary",
+      "quote": "卒中风险高出约百分之三十五，缺血性心脏病死亡风险高出约百分之十七。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c8",
+      "item_id": "1008",
+      "text": "缺少家庭托底时，用加班换安全垫比清闲更优先",
+      "layer": "L5",
+      "layer_conf": 0.83,
+      "layer_reason": "问的是不同选项哪个更重要，属于价值排序",
+      "tier": "experience",
+      "quote": "对我来说先站稳脚跟比早点下班重要得多。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c9",
+      "item_id": "1009",
+      "text": "强制 996 的管理层只是把基层年轻人当耗材",
+      "layer": "L5",
+      "layer_conf": 0.65,
+      "layer_reason": "属情绪性价值指责，无具体可核对象",
+      "tier": "assertion",
+      "quote": "把年轻人当耗材使。",
+      "cross_layer": false,
+      "l3_kind": null
+    }
+  ],
+  "warnings": [
+    "1 条内容未能抽出有效主张"
+  ]
+}

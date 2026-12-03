@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "claims": [
+    {
+      "id": "c19",
+      "item_id": "1021",
+      "text": "发足加班费也不能突破每月 36 小时的法定工时红线",
+      "layer": "L3",
+      "layer_conf": 0.94,
+      "layer_reason": "说明劳动法第四十四条与第四十一条并行适用规则，属规则层",
+      "tier": "primary",
+      "quote": "给钱也不能突破法定工时红线。",
+      "cross_layer": false,
+      "l3_kind": "statute"
+    },
+    {
+      "id": "c20",
+      "item_id": "1022",
+      "text": "缺乏稀缺溢价前，用可控加班换取现金安全垫更踏实",
+      "layer": "L5",
+      "layer_conf": 0.82,
+      "layer_reason": "关于现金安全垫与清闲之间优先级的个人价值选择",
+      "tier": "experience",
+      "quote": "用可控的加班换取现金安全垫，比追求清闲但月光更让我踏实。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c21",
+      "item_id": "1023",
+      "text": "双方对「好工作」和「值不值得」在不同年龄段的定义不同",
+      "layer": "L4",
+      "layer_conf": 0.86,
+      "layer_reason": "指出不同人生阶段对同一核心概念口径不同，属定义层",
+      "tier": "assertion",
+      "quote": "各自拿自己所处阶段对「好工作」的定义去套所有人的处境。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c22",
+      "item_id": "1024",
+      "text": "公开裁判文书统计显示超六成劳动者因举证难在加班争议中败诉",
+      "layer": "L1",
+      "layer_conf": 0.91,
+      "layer_reason": "引述司法文书网近三年公开案例抽样统计结果，属事实层",
+      "tier": "primary",
+      "quote": "超六成劳动者因无法提供带考勤审批记录的加班证据而在仲裁或诉讼中部分败诉。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c23",
+      "item_id": "1025",
+      "text": "长期强制加班最终会导致团队创新能力与代码质量下滑",
+      "layer": "L2",
+      "layer_conf": 0.85,
+      "layer_reason": "对长期强制超时带来的未来绩效与质量后果做断言，属预测层",
+      "tier": "assertion",
+      "quote": "团队长期创新能力和代码质量必然跟着往下掉。",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c24",
+      "item_id": "1026",
+      "text": "劳动法与国务院规定已确立每日八小时、每周四十小时工时底线",
+      "layer": "L3",
+      "layer_conf": 0.95,
+      "layer_reason": "陈述劳动法第三十六条与国务院工时规定的明文制度，属规则层",
+      "tier": "primary",
+      "quote": "中华人民共和国劳动法第三十六条明确规定国家实行劳动者每日工作时间不超过八小时、平均每周工作时间不超过四十四小时的工时制度。",
+      "cross_layer": false,
+      "l3_kind": "statute"
+    },
+    {
+      "id": "c25",
+      "item_id": "1027",
+      "text": "不同行业毛利率决定了工时缩减后能否保持薪酬不变",
+      "layer": "L6",
+      "layer_conf": 0.8,
+      "layer_reason": "从制造外包与高毛利软件的成本收益位置分析制约条件，属利益层",
+      "tier": "assertion",
+      "quote": "老板确实很难在不缩减人手的情况下既降工时又涨时薪",
+      "cross_layer": false,
+      "l3_kind": null
+    },
+    {
+      "id": "c26",
+      "item_id": "1028",
+      "text": "替加班辩护的人多半是收了公关费或人力资源立场",
+      "layer": "L5",
+      "layer_conf": 0.62,
+      "layer_reason": "无实证依据的站队贴标签式表态",
+      "tier": "assertion",
+      "quote": "十有八九不是人力资源就是收了公关费的水军",
+      "cross_layer": false,
+      "l3_kind": null
+    }
+  ],
+  "warnings": []
+}

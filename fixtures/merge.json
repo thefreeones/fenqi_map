@@ -1,0 +1,542 @@
+{
+  "ok": true,
+  "analysis": {
+    "topic": {
+      "query": "996 工作制合理吗",
+      "type": "social",
+      "senses": []
+    },
+    "sample_meta": {
+      "n": 28,
+      "pages": 3,
+      "note": "知乎搜索 3 组关键词各前 10 条，按相关度排序，非随机抽样"
+    },
+    "verdict_bar": [
+      {
+        "checked": "现行法律对每日、每月加班时长有明确上限",
+        "basis": "《中华人民共和国劳动法》第四十一条",
+        "basis_url": "https://www.gov.cn/",
+        "as_of": "2026-12-05",
+        "scope_note": "只核了这一句，其余未核"
+      }
+    ],
+    "consensus": [
+      "实际工时普遍超过法定上限，这一点双方都不否认",
+      "长期超时工作对健康有代价"
+    ],
+    "positions": [
+      {
+        "id": "A",
+        "label": "这是违法，不该接受",
+        "steelman": "用人单位常年突破法定工时上限，用一种「你不干有人干」的姿态把成本转给个人。既然规则写在那里，就不该用「自愿」两个字把它抹掉。",
+        "claims": [
+          {
+            "id": "c1",
+            "item_id": "1001",
+            "text": "法定工时上限是硬约束，996 已远超每月 36 小时上限",
+            "layer": "L3",
+            "layer_conf": 0.94,
+            "layer_reason": "问的是「按条文怎么规定」，属规则层，可核",
+            "tier": "primary",
+            "quote": "延长工作时间一般每日不得超过一小时，特殊原因每日不得超过三小时，每月不得超过三十六小时。",
+            "cross_layer": false,
+            "source": {
+              "author": "林律师谈劳动",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1001",
+              "voteup": 3241
+            },
+            "l3_kind": "statute"
+          },
+          {
+            "id": "c2",
+            "item_id": "1002",
+            "text": "「自愿加班」不能用来豁免法律义务",
+            "layer": "L3",
+            "layer_conf": 0.9,
+            "layer_reason": "劳动者同意不改变强制性规定的效力，属规则层",
+            "tier": "primary",
+            "quote": "劳动者签字同意不改变强制性规定的效力。",
+            "cross_layer": false,
+            "source": {
+              "author": "劳动仲裁笔记",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1002",
+              "voteup": 1108
+            },
+            "l3_kind": "statute"
+          },
+          {
+            "id": "c7",
+            "item_id": "1007",
+            "text": "每周超长工时会显著推高卒中与心脏病死亡风险",
+            "layer": "L1",
+            "layer_conf": 0.93,
+            "layer_reason": "指向已发布的流调统计事实，可通过原始研究核验",
+            "tier": "primary",
+            "quote": "卒中风险高出约百分之三十五，缺血性心脏病死亡风险高出约百分之十七。",
+            "cross_layer": false,
+            "source": {
+              "author": "公卫数据君",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1007",
+              "voteup": 2150
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c10",
+            "item_id": "1011",
+            "text": "最高法与人社部典型案例已明确认定 996 严重违法",
+            "layer": "L3",
+            "layer_conf": 0.95,
+            "layer_reason": "引述现行司法机关规范性定性，属规则层",
+            "tier": "primary",
+            "quote": "明确指出「996」工作制严重违反法律关于延长工作时间上限的规定，相关公司规章制度应认定为无效。",
+            "cross_layer": false,
+            "source": {
+              "author": "法条索引站",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1011",
+              "voteup": 2890
+            },
+            "l3_kind": "statute"
+          },
+          {
+            "id": "c11",
+            "item_id": "1012",
+            "text": "就算允许调休或补偿，拿健康换短期现金流也不该被鼓励",
+            "layer": "L5",
+            "layer_conf": 0.79,
+            "layer_reason": "否定规则层面补偿，坚持健康优先（兼 L3）",
+            "tier": "experience",
+            "quote": "拿健康换短期现金流本身就是一条不该被鼓励的规则。",
+            "cross_layer": true,
+            "source": {
+              "author": "住院恢复中的老李",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1012",
+              "voteup": 1540
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c16",
+            "item_id": "1017",
+            "text": "全国企业就业人员周均工时长期超过四十小时标准基准",
+            "layer": "L1",
+            "layer_conf": 0.93,
+            "layer_reason": "指向国家统计局已公布的统计数据，属事实层",
+            "tier": "primary",
+            "quote": "近年来周均工时长期维持在四十八小时以上，明显高于每周四十小时的标准工时基准。",
+            "cross_layer": false,
+            "source": {
+              "author": "宏观统计观察",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1017",
+              "voteup": 1680
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c19",
+            "item_id": "1021",
+            "text": "发足加班费也不能突破每月 36 小时的法定工时红线",
+            "layer": "L3",
+            "layer_conf": 0.94,
+            "layer_reason": "说明劳动法第四十四条与第四十一条并行适用规则，属规则层",
+            "tier": "primary",
+            "quote": "给钱也不能突破法定工时红线。",
+            "cross_layer": false,
+            "source": {
+              "author": "法务老张",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1021",
+              "voteup": 1345
+            },
+            "l3_kind": "statute"
+          },
+          {
+            "id": "c23",
+            "item_id": "1025",
+            "text": "长期强制加班最终会导致团队创新能力与代码质量下滑",
+            "layer": "L2",
+            "layer_conf": 0.85,
+            "layer_reason": "对长期强制超时带来的未来绩效与质量后果做断言，属预测层",
+            "tier": "assertion",
+            "quote": "团队长期创新能力和代码质量必然跟着往下掉。",
+            "cross_layer": false,
+            "source": {
+              "author": "工程效能架构师",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1025",
+              "voteup": 1180
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c24",
+            "item_id": "1026",
+            "text": "劳动法与国务院规定已确立每日八小时、每周四十小时工时底线",
+            "layer": "L3",
+            "layer_conf": 0.95,
+            "layer_reason": "陈述劳动法第三十六条与国务院工时规定的明文制度，属规则层",
+            "tier": "primary",
+            "quote": "中华人民共和国劳动法第三十六条明确规定国家实行劳动者每日工作时间不超过八小时、平均每周工作时间不超过四十四小时的工时制度。",
+            "cross_layer": false,
+            "source": {
+              "author": "普法小助手",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1026",
+              "voteup": 1025
+            },
+            "l3_kind": "statute"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "label": "只要给够钱，我愿意",
+        "steelman": "在收入差距巨大的现实里，用时间换钱是很多人唯一能主动做的选择。把它一律骂成被剥削，是替别人决定什么对他好。",
+        "claims": [
+          {
+            "id": "c3",
+            "item_id": "1003",
+            "text": "高强度加班换来的收入，对某些阶段的人是划算选择",
+            "layer": "L5",
+            "layer_conf": 0.85,
+            "layer_reason": "问的是「值不值得」，没有可查对象，只能由本人赋权",
+            "tier": "experience",
+            "quote": "对我那个阶段来说，用高强度时间换启动资金这买卖划算。",
+            "cross_layer": false,
+            "source": {
+              "author": "北漂后端阿凯",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1003",
+              "voteup": 2744
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c4",
+            "item_id": "1004",
+            "text": "禁止加班会让一部分人失去高薪或收入来源",
+            "layer": "L2",
+            "layer_conf": 0.86,
+            "layer_reason": "指向未来后果，属于预测，不可证实也不可证伪",
+            "tier": "assertion",
+            "quote": "最后一部分基层从业者反而会失去拿高薪的机会。",
+            "cross_layer": false,
+            "source": {
+              "author": "创业观察老周",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1004",
+              "voteup": 651
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c8",
+            "item_id": "1008",
+            "text": "缺少家庭托底时，用加班换安全垫比清闲更优先",
+            "layer": "L5",
+            "layer_conf": 0.83,
+            "layer_reason": "问的是不同选项哪个更重要，属于价值排序",
+            "tier": "experience",
+            "quote": "对我来说先站稳脚跟比早点下班重要得多。",
+            "cross_layer": false,
+            "source": {
+              "author": "小镇做题家小陈",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1008",
+              "voteup": 980
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c12",
+            "item_id": "1013",
+            "text": "在年轻阶段用高强度加班攒首付是一种合理的个人选择",
+            "layer": "L5",
+            "layer_conf": 0.84,
+            "layer_reason": "关乎个人人生节奏与权衡选择，属价值层",
+            "tier": "experience",
+            "quote": "每个人有权利选择自己的生活节奏。",
+            "cross_layer": false,
+            "source": {
+              "author": "IC打工人Sam",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1013",
+              "voteup": 1220
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c13",
+            "item_id": "1014",
+            "text": "强行限制研发工时早晚会导致高薪岗位向海外转移",
+            "layer": "L2",
+            "layer_conf": 0.87,
+            "layer_reason": "使用「早晚会」断言未来后果，属于预测层",
+            "tier": "assertion",
+            "quote": "跨国公司和大厂早晚会把一部分高成本研发中心转移到东南亚或者东欧",
+            "cross_layer": false,
+            "source": {
+              "author": "产业观察手记",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1014",
+              "voteup": 418
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c17",
+            "item_id": "1018",
+            "text": "下游小厂靠加班赶急单才不至于丢单发不出工资",
+            "layer": "L6",
+            "layer_conf": 0.86,
+            "layer_reason": "立足中小外包企业主的生存与收益位置表达，属利益层",
+            "tier": "experience",
+            "quote": "很多时候不是老板想折磨人，是产业链下游根本没留缓冲余地。",
+            "cross_layer": false,
+            "source": {
+              "author": "外包团队小老板",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1018",
+              "voteup": 512
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c20",
+            "item_id": "1022",
+            "text": "缺乏稀缺溢价前，用可控加班换取现金安全垫更踏实",
+            "layer": "L5",
+            "layer_conf": 0.82,
+            "layer_reason": "关于现金安全垫与清闲之间优先级的个人价值选择",
+            "tier": "experience",
+            "quote": "用可控的加班换取现金安全垫，比追求清闲但月光更让我踏实。",
+            "cross_layer": false,
+            "source": {
+              "author": "测试工程师大刘",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1022",
+              "voteup": 730
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c25",
+            "item_id": "1027",
+            "text": "不同行业毛利率决定了工时缩减后能否保持薪酬不变",
+            "layer": "L6",
+            "layer_conf": 0.8,
+            "layer_reason": "从制造外包与高毛利软件的成本收益位置分析制约条件，属利益层",
+            "tier": "assertion",
+            "quote": "老板确实很难在不缩减人手的情况下既降工时又涨时薪",
+            "cross_layer": false,
+            "source": {
+              "author": "制造业财务总监",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1027",
+              "voteup": 845
+            },
+            "l3_kind": null
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "label": "问题不在工时，在议价能力",
+        "steelman": "规定写得再严，个体没有议价能力时也只能接受。真正该问的不是「几小时算违法」，而是「为什么拒绝的代价这么高」。",
+        "claims": [
+          {
+            "id": "c5",
+            "item_id": "1005",
+            "text": "工时问题的根源是劳动力供需与议价结构",
+            "layer": "L6",
+            "layer_conf": 0.84,
+            "layer_reason": "立场与说话者的收益、代价位置相关，标利益位置",
+            "tier": "assertion",
+            "quote": "工时问题的根源是劳动力供需与议价结构。",
+            "cross_layer": false,
+            "source": {
+              "author": "经济学人茶馆",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1005",
+              "voteup": 1893
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c6",
+            "item_id": "1006",
+            "text": "用「违法」来论证「不该干」，是把两件事焊在一起",
+            "layer": "L3",
+            "layer_conf": 0.81,
+            "layer_reason": "区分法律评价与个人正当性（兼 L5）",
+            "tier": "assertion",
+            "quote": "法律评价与个人选择的正当性是两个问题",
+            "cross_layer": true,
+            "source": {
+              "author": "逻辑小课堂",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1006",
+              "voteup": 402
+            },
+            "l3_kind": "case"
+          },
+          {
+            "id": "c14",
+            "item_id": "1015",
+            "text": "很多企业超时加班但员工单位小时报酬未随工时同步上涨",
+            "layer": "L1",
+            "layer_conf": 0.88,
+            "layer_reason": "陈述统计数据中工资与工时的已发生状态，属事实层",
+            "tier": "primary",
+            "quote": "员工单位小时报酬并未随工时同步上涨。",
+            "cross_layer": false,
+            "source": {
+              "author": "财报拆解员",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1015",
+              "voteup": 1760
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c15",
+            "item_id": "1016",
+            "text": "争论双方把「强制免费加班」和「明码标价多劳多得」混为一谈",
+            "layer": "L4",
+            "layer_conf": 0.89,
+            "layer_reason": "界定清晰「加班」的两种口径后部分分歧可消解，属定义层",
+            "tier": "assertion",
+            "quote": "把这两个概念切开，至少一半的口水仗会立刻消失。",
+            "cross_layer": false,
+            "source": {
+              "author": "概念拆解室",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1016",
+              "voteup": 890
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c18",
+            "item_id": "1019",
+            "text": "现行条例下超时加班行政罚款极低，难以约束企业",
+            "layer": "L3",
+            "layer_conf": 0.91,
+            "layer_reason": "说明现行劳动保障监察条例处罚标准及法律规定，属规则层",
+            "tier": "primary",
+            "quote": "往往只是责令改正加按每人一百至五百元标准罚款",
+            "cross_layer": false,
+            "source": {
+              "author": "劳动合规研究员",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1019",
+              "voteup": 1410
+            },
+            "l3_kind": "statute"
+          },
+          {
+            "id": "c21",
+            "item_id": "1023",
+            "text": "双方对「好工作」和「值不值得」在不同年龄段的定义不同",
+            "layer": "L4",
+            "layer_conf": 0.86,
+            "layer_reason": "指出不同人生阶段对同一核心概念口径不同，属定义层",
+            "tier": "assertion",
+            "quote": "各自拿自己所处阶段对「好工作」的定义去套所有人的处境。",
+            "cross_layer": false,
+            "source": {
+              "author": "职业规划师陈姐",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1023",
+              "voteup": 640
+            },
+            "l3_kind": null
+          },
+          {
+            "id": "c22",
+            "item_id": "1024",
+            "text": "公开裁判文书统计显示超六成劳动者因举证难在加班争议中败诉",
+            "layer": "L1",
+            "layer_conf": 0.91,
+            "layer_reason": "引述司法文书网近三年公开案例抽样统计结果，属事实层",
+            "tier": "primary",
+            "quote": "超六成劳动者因无法提供带考勤审批记录的加班证据而在仲裁或诉讼中部分败诉。",
+            "cross_layer": false,
+            "source": {
+              "author": "裁判文书数据社",
+              "url": "https://www.zhihu.com/question/mock-996/answer/1024",
+              "voteup": 1590
+            },
+            "l3_kind": null
+          }
+        ]
+      }
+    ],
+    "cruxes": [
+      {
+        "question": "现行法律对每日、每月加班时长是怎么规定的？",
+        "layer": "L3",
+        "adjudicability": "high",
+        "verdict": {
+          "label": "属实",
+          "evidence": "《劳动法》第四十一条",
+          "as_of": "2026-12-05"
+        },
+        "layer_source_claim_id": "c1"
+      },
+      {
+        "question": "为了收入熬坏身体，值不值得？",
+        "layer": "L5",
+        "adjudicability": "low",
+        "verdict": {
+          "label": "待查证",
+          "evidence": "无可查对象，属价值选择",
+          "as_of": "—"
+        },
+        "layer_source_claim_id": "c3"
+      }
+    ],
+    "adjudicability": {
+      "high": 10,
+      "total": 28,
+      "ratio": 0.36
+    },
+    "noise": {
+      "count": 2,
+      "note": "纯情绪、贴标签、离题内容"
+    },
+    "sources": [
+      {
+        "title": "996 是福报吗？先把劳动法第四十一条读一遍",
+        "author": "林律师谈劳动",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1001",
+        "voteup": 3241
+      },
+      {
+        "title": "最高法与人社部典型案例早就对「996」定过性",
+        "author": "法条索引站",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1011",
+        "voteup": 2890
+      },
+      {
+        "title": "说说我在一线互联网公司干 996 的三年",
+        "author": "北漂后端阿凯",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1003",
+        "voteup": 2744
+      },
+      {
+        "title": "拿临床研究和统计局数据看超长工时的健康代价",
+        "author": "公卫数据君",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1007",
+        "voteup": 2150
+      },
+      {
+        "title": "别只盯着工时骂了，真正卡脖子的是议价权",
+        "author": "经济学人茶馆",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1005",
+        "voteup": 1893
+      },
+      {
+        "title": "老板只谈奋斗不谈股权和利益分配，才是问题核心",
+        "author": "财报拆解员",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1015",
+        "voteup": 1760
+      },
+      {
+        "title": "人社部报告与招聘平台调研：实际超法定工时已成行业普遍现状",
+        "author": "宏观统计观察",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1017",
+        "voteup": 1680
+      },
+      {
+        "title": "多起劳动争议统计表明，超时加班举证门槛其实很高",
+        "author": "裁判文书数据社",
+        "url": "https://www.zhihu.com/question/mock-996/answer/1024",
+        "voteup": 1590
+      }
+    ]
+  }
+}
