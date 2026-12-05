@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分歧地图 · 演示视频</title>
+<style>
+  :root{
+    --ink:#121212; --muted:#8590A6; --paper:#F7F8FA; --line:#E3E7EF;
+    --brand:#1E5EFF; --bg:#0B0C0F;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    min-height:100vh; display:flex; flex-direction:column; align-items:center;
+    padding:32px 20px 48px;
+  }
+  header{width:100%; max-width:1040px; display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:18px}
+  h1{font-size:22px; font-weight:700; letter-spacing:.5px; margin:0}
+  .sub{font-size:13px; color:#8A93A6}
+  .stage{
+    width:100%; max-width:1040px; background:#000; border-radius:12px; overflow:hidden;
+    box-shadow:0 18px 60px rgba(0,0,0,.55); border:1px solid #1E222B;
+  }
+  video{display:block; width:100%; height:auto; background:#000}
+  .meta{
+    width:100%; max-width:1040px; margin-top:18px; display:flex; gap:22px;
+    flex-wrap:wrap; align-items:center; justify-content:space-between;
+  }
+  .lede{font-size:15px; line-height:1.7; color:#C9D1E0; max-width:640px; margin:0}
+  .lede b{color:#fff}
+  .links{display:flex; gap:10px; flex-wrap:wrap}
+  a.btn{
+    display:inline-block; padding:10px 18px; border-radius:8px; text-decoration:none;
+    font-size:14px; font-weight:600; transition:.15s ease;
+  }
+  a.primary{background:var(--brand); color:#fff}
+  a.primary:hover{filter:brightness(1.1)}
+  a.ghost{border:1px solid #2A3140; color:#C9D1E0}
+  a.ghost:hover{border-color:#3C4759; color:#fff}
+  footer{width:100%; max-width:1040px; margin-top:28px; font-size:12px; color:#5C6579; line-height:1.8}
+  @media (max-width:640px){
+    body{padding:20px 14px 36px}
+    h1{font-size:18px}
+    .lede{font-size:13.5px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>分歧地图 · 演示视频</h1>
+  <span class="sub">知乎黑客松 S3 · AI × 知识与探索 · 2 分 40 秒</span>
+</header>
+
+<div class="stage">
+  <video controls playsinline preload="metadata"
+         src="fenqi-map-demo.mp4"
+         poster="">
+    你的浏览器不支持内嵌视频，可以直接下载：
+    <a href="fenqi-map-demo.mp4" style="color:#7FA6FF">fenqi-map-demo.mp4</a>
+  </video>
+</div>
+
+<div class="meta">
+  <p class="lede">
+    知乎不缺答案，缺的是告诉你<b>这些答案为什么互相打架</b>。
+    这支视频演示三个动作：看结构 → 从可核对处开始了解 → 查看完整档案。
+  </p>
+  <div class="links">
+    <a class="btn primary" href="http://115.29.236.218/" target="_blank" rel="noopener">打开体验地址</a>
+    <a class="btn ghost" href="https://github.com/thefreeones/fenqi_map" target="_blank" rel="noopener">代码仓库</a>
+  </div>
+</div>
+
+<footer>
+  体验地址：http://115.29.236.218/ ｜ 免登录直接使用 ｜ 视频中的统计数字与标签均取自当前线上版本<br>
+  我们逼你思考，因为你本可以更聪明。
+</footer>
+</body>
+</html>
